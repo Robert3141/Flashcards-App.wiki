@@ -1,6 +1,6 @@
 Welcome to the Flashcards-App wiki!
 
-Please **check** the FAQ and the post your questions
+Please **check** the FAQ and then post your questions
 
 ***
 
