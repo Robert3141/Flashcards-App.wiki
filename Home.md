@@ -9,7 +9,7 @@ Please **check** the FAQ and then post your questions
 ***
 
 * **Q** - What format is the file in?
-* **A** - `term1&def1&term2&def2&` where `term1` is one side of the flashcard and `def1` is the other side. [An example file](https://github.com/Robert3141/Flashcards-App/blob/master/Full%20Latin%20Vocab.txt)
+* **A** - `term1&def1&term2&def2&` where `term1` is one side of the flashcard and `def1` is the other side. The file needs to be in UTF-8  format [An example file](https://github.com/Robert3141/Flashcards-App/blob/master/Full%20Latin%20Vocab.txt)
 
 ***
 
